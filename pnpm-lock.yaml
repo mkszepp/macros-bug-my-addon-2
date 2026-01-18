@@ -116,7 +116,7 @@ importers:
         version: 16.5.0
       macros-bug-my-addon-1:
         specifier: git+https://github.com/mkszepp/macros-bug-my-addon-1.git#dist
-        version: macro-bug-addon-1@https://codeload.github.com/mkszepp/macros-bug-my-addon-1/tar.gz/b8a791a6153d4740f392483594eb1a0ce26d06c4(@babel/core@7.28.6)(@embroider/macros@1.19.6(@glint/template@1.7.3))
+        version: macro-bug-addon-1@https://codeload.github.com/mkszepp/macros-bug-my-addon-1/tar.gz/fbed2bb8b7e6e94c1bc59bf9a32fced0f7310521(@babel/core@7.28.6)
       prettier:
         specifier: ^3.4.2
         version: 3.8.0
@@ -3598,11 +3598,9 @@ packages:
   lru-cache@5.1.1:
     resolution: {integrity: sha512-KpNARQA3Iwv+jTA0utUVVbrh+Jlrr1Fv0e56GGzAFOXN7dk/FviaDW8LHmK52DlcH4WP2n6gI8vN1aesBFgo9w==}
 
-  macro-bug-addon-1@https://codeload.github.com/mkszepp/macros-bug-my-addon-1/tar.gz/b8a791a6153d4740f392483594eb1a0ce26d06c4:
-    resolution: {tarball: https://codeload.github.com/mkszepp/macros-bug-my-addon-1/tar.gz/b8a791a6153d4740f392483594eb1a0ce26d06c4}
+  macro-bug-addon-1@https://codeload.github.com/mkszepp/macros-bug-my-addon-1/tar.gz/fbed2bb8b7e6e94c1bc59bf9a32fced0f7310521:
+    resolution: {tarball: https://codeload.github.com/mkszepp/macros-bug-my-addon-1/tar.gz/fbed2bb8b7e6e94c1bc59bf9a32fced0f7310521}
     version: 0.0.0
-    peerDependencies:
-      '@embroider/macros': ^1.18.0
 
   makeerror@1.0.12:
     resolution: {integrity: sha512-JmqCvUhmt43madlpFzG4BQzG2Z3m6tvQDNKdClZnO3VbIudJYmxsT0FNJMeiB2+JTSlTQTSbU8QdesVmwJcmLg==}
@@ -9431,10 +9429,9 @@ snapshots:
     dependencies:
       yallist: 3.1.1
 
-  macro-bug-addon-1@https://codeload.github.com/mkszepp/macros-bug-my-addon-1/tar.gz/b8a791a6153d4740f392483594eb1a0ce26d06c4(@babel/core@7.28.6)(@embroider/macros@1.19.6(@glint/template@1.7.3)):
+  macro-bug-addon-1@https://codeload.github.com/mkszepp/macros-bug-my-addon-1/tar.gz/fbed2bb8b7e6e94c1bc59bf9a32fced0f7310521(@babel/core@7.28.6):
     dependencies:
       '@embroider/addon-shim': 1.10.2
-      '@embroider/macros': 1.19.6(@glint/template@1.7.3)
       decorator-transforms: 2.3.1(@babel/core@7.28.6)
     transitivePeerDependencies:
       - '@babel/core'
