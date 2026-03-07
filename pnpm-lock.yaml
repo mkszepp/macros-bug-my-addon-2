@@ -116,7 +116,7 @@ importers:
         version: 17.4.0
       macros-bug-my-addon-1:
         specifier: git+https://github.com/mkszepp/macros-bug-my-addon-1.git#dist
-        version: macro-bug-addon-1@https://codeload.github.com/mkszepp/macros-bug-my-addon-1/tar.gz/039c99f0f826aab519438d417350296cee5b9bde(@babel/core@7.29.0)
+        version: macro-bug-addon-1@https://codeload.github.com/mkszepp/macros-bug-my-addon-1/tar.gz/df1a3411833a25315e542c8f6cd3120446db6daf(@babel/core@7.29.0)(@glint/template@1.7.4)
       prettier:
         specifier: ^3.8.1
         version: 3.8.1
@@ -3297,8 +3297,8 @@ packages:
   lru-cache@5.1.1:
     resolution: {integrity: sha512-KpNARQA3Iwv+jTA0utUVVbrh+Jlrr1Fv0e56GGzAFOXN7dk/FviaDW8LHmK52DlcH4WP2n6gI8vN1aesBFgo9w==}
 
-  macro-bug-addon-1@https://codeload.github.com/mkszepp/macros-bug-my-addon-1/tar.gz/039c99f0f826aab519438d417350296cee5b9bde:
-    resolution: {tarball: https://codeload.github.com/mkszepp/macros-bug-my-addon-1/tar.gz/039c99f0f826aab519438d417350296cee5b9bde}
+  macro-bug-addon-1@https://codeload.github.com/mkszepp/macros-bug-my-addon-1/tar.gz/df1a3411833a25315e542c8f6cd3120446db6daf:
+    resolution: {tarball: https://codeload.github.com/mkszepp/macros-bug-my-addon-1/tar.gz/df1a3411833a25315e542c8f6cd3120446db6daf}
     version: 0.0.0
 
   makeerror@1.0.12:
@@ -8531,12 +8531,14 @@ snapshots:
     dependencies:
       yallist: 3.1.1
 
-  macro-bug-addon-1@https://codeload.github.com/mkszepp/macros-bug-my-addon-1/tar.gz/039c99f0f826aab519438d417350296cee5b9bde(@babel/core@7.29.0):
+  macro-bug-addon-1@https://codeload.github.com/mkszepp/macros-bug-my-addon-1/tar.gz/df1a3411833a25315e542c8f6cd3120446db6daf(@babel/core@7.29.0)(@glint/template@1.7.4):
     dependencies:
       '@embroider/addon-shim': 1.10.2
+      '@embroider/macros': 1.20.1(@babel/core@7.29.0)(@glint/template@1.7.4)
       decorator-transforms: 2.3.1(@babel/core@7.29.0)
     transitivePeerDependencies:
       - '@babel/core'
+      - '@glint/template'
       - supports-color
 
   makeerror@1.0.12:
